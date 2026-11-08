@@ -1,0 +1,28 @@
+{
+    "version": 1,
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "copyright": "All sprites by novashrugs (discord)",
+    "license": "CC-BY-SA-3.0",
+    "states": [
+        {
+            "name": "leftlegstripes_bottom",
+            "directions": 4
+        },
+        {
+            "name": "leftlegstripes_top",
+            "directions": 4
+        },
+        {
+            "name": "rightlegstripes_bottom",
+            "directions": 4
+        },
+        {
+            "name": "rightlegstripes_top",
+            "directions": 4
+        }
+    ]
+}
+

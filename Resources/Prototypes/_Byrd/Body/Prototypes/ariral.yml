@@ -1,0 +1,55 @@
+- type: body
+  name: "ariral"
+  id: Ariral
+  root: chest
+  slots:
+    head:
+      part: HeadAriral
+      connections:
+      - chest
+      organs:
+        brain: OrganHumanBrain
+        eyes: OrganHumanEyes
+    chest:
+      part: ChestAriral
+      connections:
+      - groin
+      - right arm
+      - left arm
+      - head
+      organs:
+        heart: OrganAriralHeart
+        lungs: OrganHumanLungs
+    groin:
+      part: GroinAriral
+      connections:
+      - right leg
+      - left leg
+      organs:
+        stomach: OrganAnimalStomach
+        liver: OrganAnimalLiver
+        kidneys: OrganHumanKidneys
+    right arm:
+      part: RightArmAriral
+      connections:
+      - right hand
+    left arm:
+      part: LeftArmAriral
+      connections:
+      - left hand
+    right hand:
+      part: RightHandAriral
+    left hand:
+      part: LeftHandAriral
+    right leg:
+      part: RightLegAriral
+      connections:
+      - right foot
+    left leg:
+      part: LeftLegAriral
+      connections:
+      - left foot
+    right foot:
+      part: RightFootAriral
+    left foot:
+      part: LeftFootAriral

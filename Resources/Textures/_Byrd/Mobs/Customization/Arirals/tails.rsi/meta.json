@@ -1,0 +1,40 @@
+{
+    "version": 1,
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "copyright": "All sprites by novashrugs (discord)",
+    "license": "CC-BY-SA-3.0",
+    "states": [
+        {
+            "name": "tail",
+            "directions": 4
+        },
+        {
+            "name": "tail_longtuft",
+            "directions": 4
+        },
+        {
+            "name": "tail_partedtuft",
+            "directions": 4
+        },
+        {
+            "name": "tail_shorttuft",
+            "directions": 4
+        },
+        {
+            "name": "tailstripes_bottom",
+            "directions": 4
+        },
+        {
+            "name": "tailstripes_top",
+            "directions": 4
+        },
+        {
+            "name": "tailtuftband",
+            "directions": 4
+        }
+    ]
+}
+

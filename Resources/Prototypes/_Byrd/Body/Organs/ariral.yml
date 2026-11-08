@@ -1,0 +1,17 @@
+- type: entity
+  abstract: true
+  id: OrganAriral
+  parent: BaseHumanOrgan
+  suffix: "ariral"
+  components:
+  - type: Sprite
+    sprite: Mobs/Species/Human/organs.rsi
+  - type: Damageable
+    damageModifierSet: Ariral
+
+- type: entity
+  id: OrganAriralHeart
+  parent: [OrganHumanHeart, OrganAriral]
+  components:
+  - type: Metabolizer
+    metabolizerTypes: [ Ariral ]

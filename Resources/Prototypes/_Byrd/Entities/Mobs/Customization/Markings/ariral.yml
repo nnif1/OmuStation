@@ -1,0 +1,159 @@
+# Ears
+- type: marking
+  id: AriralEars
+  bodyPart: HeadTop
+  markingCategory: HeadTop
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/ears.rsi
+    state: ears
+
+# Tails
+- type: marking
+  id: AriralTail
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail
+
+- type: marking
+  id: AriralTailLongTuft
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail_longtuft
+
+- type: marking
+  id: AriralTailPartedTuft
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail_partedtuft
+
+- type: marking
+  id: AriralTailShorttuft
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail_shorttuft
+
+- type: marking
+  id: AriralTailStripesBottom
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tailstripes_bottom
+
+- type: marking
+  id: AriralTailStripesTop
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tailstripes_top
+
+- type: marking
+  id: AriralTailTuftBand
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tail
+  - sprite: _Byrd/Mobs/Customization/Arirals/tails.rsi
+    state: tailtuftband
+
+# Arms
+- type: marking
+  id: AriralLArmStripesBottom
+  markingCategory: LeftArm
+  bodyPart: LArm
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/arms.rsi
+    state: leftarmstripes_bottom
+
+- type: marking
+  id: AriralLArmStripesTop
+  markingCategory: LeftArm
+  bodyPart: LArm
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/arms.rsi
+    state: leftarmstripes_top
+
+- type: marking
+  id: AriralRArmStripesBottom
+  markingCategory: RightArm
+  bodyPart: RArm
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/arms.rsi
+    state: rightarmstripes_bottom
+
+- type: marking
+  id: AriralRArmStripesTop
+  markingCategory: RightArm
+  bodyPart: RArm
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/arms.rsi
+    state: rightarmstripes_top
+
+# Legs
+- type: marking
+  id: AriralLLegStripesBottom
+  markingCategory: LeftLeg
+  bodyPart: LLeg
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/legs.rsi
+    state: leftlegstripes_bottom
+
+- type: marking
+  id: AriralLLegStripesTop
+  markingCategory: LeftLeg
+  bodyPart: LLeg
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/legs.rsi
+    state: leftlegstripes_top
+
+- type: marking
+  id: AriralRLegStripesBottom
+  markingCategory: RightLeg
+  bodyPart: RLeg
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/legs.rsi
+    state: rightlegstripes_bottom
+
+- type: marking
+  id: AriralRLegStripesTop
+  markingCategory: RightLeg
+  bodyPart: RLeg
+  speciesRestriction: [Ariral]
+  sprites:
+  - sprite: _Byrd/Mobs/Customization/Arirals/legs.rsi
+    state: rightlegstripes_top

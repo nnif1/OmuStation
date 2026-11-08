@@ -1,0 +1,199 @@
+- type: entity
+  save: false
+  name: Urist McAriral
+  parent: BaseMobSpeciesOrganic
+  id: BaseMobAriral
+  abstract: true
+  components:
+  - type: HumanoidAppearance
+    species: Ariral
+    markingsDisplacement:
+      Chest:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: jumpsuit
+      LLeg:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: jumpsuit # Overlays FOR SOME REASON use LLeg, so it has to stay on jumpsuit or else it will show everything except the right leg. It does, in turn, make some l-leg overlays apply on both legs.
+      RLeg:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: r_leg
+      LFoot:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: l_leg
+      RFoot:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: r_leg
+  - type: Hunger
+  - type: Inventory
+    speciesId: Ariral
+    femaleDisplacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: jumpsuit
+      shoes:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: shoes
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: outerclothing
+    displacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: jumpsuit
+      shoes:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: shoes
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: outerclothing
+  - type: Thirst
+  - type: Icon
+    sprite: _Byrd/Mobs/Species/Arirals/parts.rsi
+    state: full
+  - type: Body
+    prototype: Ariral
+    requiredLegs: 2
+  - type: LanguageKnowledge
+    speaks:
+    - TauCetiBasic
+    understands:
+    - TauCetiBasic
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      path: /Audio/Weapons/pierce.ogg
+    angle: 30
+    animation: WeaponArcClaw
+    damage:
+      types:
+        Blunt: 2
+        Slash: 3
+  - type: Perishable
+  - type: Damageable
+    damageModifierSet: Ariral
+  - type: Temperature
+    atmosTemperatureTransferEfficiency: 0.01
+  - type: Bloodstream
+    bloodlossDamage:
+      types:
+        Bloodloss: 1
+    bloodlossHealDamage:
+      types:
+        Bloodloss: -0.25
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: AriralBlood
+        Quantity: 200
+  - type: Vocal
+    sounds:
+      Male: SoundsAriralMale
+      Female: SoundsAriralFemale
+      Unsexed: SoundsAriralFemale
+  - type: Butcherable
+    butcheringType: Spike
+    spawned:
+    - id: FoodMeatAriral
+      amount: 3
+  - type: Sprinter
+    sprintSpeedMultiplier: 1.85
+    staminaDrainRate: 15
+  - type: Tag
+    tags:
+    - AriralEmotes
+    - CanPilot
+    - FootstepSound
+    - DoorBumpOpener
+    - AnomalyHost
+
+- type: entity
+  save: false
+  name: Ariral Dummy
+  parent: MobHumanDummy
+  id: MobAriralDummy
+  categories: [ HideSpawnMenu ]
+  description: A dummy ariral meant to be used in character setup.
+  components:
+  - type: HumanoidAppearance
+    species: Ariral
+    markingsDisplacement:
+      Chest:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: jumpsuit
+      LLeg:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: jumpsuit
+      RLeg:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: r_leg
+      LFoot:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/parts_digitigrade.rsi
+            state: l_foot
+      RFoot:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/parts_digitigrade.rsi
+            state: r_foot
+  - type: Inventory
+    speciesId: Ariral
+    femaleDisplacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: jumpsuit
+      shoes:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: shoes
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: outerclothing
+    displacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: jumpsuit
+      shoes:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: shoes
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Vulpkanin/displacement.rsi
+            state: outerclothing
